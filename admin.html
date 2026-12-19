@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SPORTS ZONE | Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="wrap">
+            <a class="logo" href="../index.html">
+                <img src="../images/logo.png" alt="logo">
+                SPORTS <b>ZONE</b>
+            </a>
+
+            <input type="checkbox" id="mt">
+            <label class="menu" for="mt">☰</label>
+
+            <div class="links">
+                <a href="../index.html" class="">Home</a>
+                <a href="shop.html" class="">Shop</a>
+                <a href="about.html" class="">About</a>
+                <a href="login.html" class="">Login</a>
+                <a href="admin.html" class="on">Admin</a>
+                <a href="cart.html" class="">Cart</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="wrap">
+        <section>
+            <h2>Admin <em>dashboard</em></h2>
+
+            <a class="btn sm" href="#financial" style="margin-bottom:20px">
+                Financial report ↓
+            </a>
+
+            <div class="grid">
+                <div class="glass">
+                    <div class="stat">14</div>
+                    Products
+                </div>
+
+                <div class="glass">
+                    <div class="stat">2,410</div>
+                    Orders
+                </div>
+
+                <div class="glass">
+                    <div class="stat">$180,250</div>
+                    Revenue
+                </div>
+
+                <div class="glass">
+                    <div class="stat">2</div>
+                    Low stock
+                </div>
+            </div>
+
+            <section id="financial" style="padding:30px 0">
+                <h2>Financial <em>report</em></h2>
+
+                <p style="opacity:.7;margin-bottom:18px">
+                    Jul – Dec 2026 · USD · sample figures for demonstration
+                </p>
+
+                <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))">
+                    <div class="glass">
+                        <div class="stat">$180,250</div>
+                        Revenue
+                    </div>
+
+                    <div class="glass">
+                        <div class="stat">$75,705 (42%)</div>
+                        Gross profit
+                    </div>
+
+                    <div class="glass">
+                        <div class="stat">$19,778 (11.0%)</div>
+                        Net profit
+                    </div>
+
+                    <div class="glass">
+                        <div class="stat">2,410</div>
+                        Orders
+                    </div>
+
+                    <div class="glass">
+                        <div class="stat">$74.79</div>
+                        Avg. order value
+                    </div>
+                </div>
+
+                <br>
+
+                <div class="two">
+                    <div class="glass">
+                        <h3>Monthly revenue</h3>
+
+                        <div class="chart">
+                            <div>
+                                $18,400
+                                <i style="height:31%"></i>
+                                <b>Jul</b>
+                            </div>
+
+                            <div>
+                                $21,250
+                                <i style="height:36%"></i>
+                                <b>Aug</b>
+                            </div>
+
+                            <div>
+                                $24,800
+                                <i style="height:42%"></i>
+                                <b>Sep</b>
+                            </div>
+
+                            <div>
+                                $29,600
+                                <i style="height:50%"></i>
+                                <b>Oct</b>
+                            </div>
+
+                            <div>
+                                $38,900
+                                <i style="height:66%"></i>
+                                <b>Nov</b>
+                            </div>
+
+                            <div>
+                                $47,300
+                                <i style="height:80%"></i>
+                                <b>Dec</b>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass" style="overflow:auto">
+                        <h3>Profit &amp; loss</h3>
+
+                        <table>
+                            <tr>
+                                <td>Revenue</td>
+                                <td class="r">$180,250</td>
+                            </tr>
+
+                            <tr>
+                                <td>Cost of goods sold</td>
+                                <td class="r">−$104,545</td>
+                            </tr>
+
+                            <tr class="sum">
+                                <td>Gross profit</td>
+                                <td class="r">$75,705</td>
+                            </tr>
+
+                            <tr>
+                                <td>Marketing & ads</td>
+                                <td class="r">−$14,400</td>
+                            </tr>
+
+                            <tr>
+                                <td>Shipping & fulfillment</td>
+                                <td class="r">−$11,700</td>
+                            </tr>
+
+                            <tr>
+                                <td>Payment processing fees</td>
+                                <td class="r">−$5,227</td>
+                            </tr>
+
+                            <tr>
+                                <td>Staff & operations</td>
+                                <td class="r">−$21,000</td>
+                            </tr>
+
+                            <tr>
+                                <td>Platform & hosting</td>
+                                <td class="r">−$3,600</td>
+                            </tr>
+
+                            <tr>
+                                <td>Total expenses</td>
+                                <td class="r">−$55,927</td>
+                            </tr>
+
+                            <tr class="sum">
+                                <td>Net profit</td>
+                                <td class="r">$19,778</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <br>
+
+                <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+
+                    <div class="glass">
+                        <h3>Revenue by category</h3>
+                        <br>
+
+                        <div>
+                            Sneakers
+                            <b style="float:right">$98,900 (54.9%)</b>
+                            <div class="meter">
+                                <i style="width:54.9%"></i>
+                            </div>
+                        </div>
+
+                        <div>
+                            Apparel
+                            <b style="float:right">$52,200 (29.0%)</b>
+                            <div class="meter">
+                                <i style="width:29.0%"></i>
+                            </div>
+                        </div>
+
+                        <div>
+                            Equipment
+                            <b style="float:right">$29,150 (16.2%)</b>
+                            <div class="meter">
+                                <i style="width:16.2%"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass">
+                        <h3>Payment methods</h3>
+                        <br>
+
+                        <div>
+                            Card
+                            <b style="float:right">62%</b>
+                            <div class="meter">
+                                <i style="width:62%"></i>
+                            </div>
+                        </div>
+
+                        <div>
+                            PayPal
+                            <b style="float:right">24%</b>
+                            <div class="meter">
+                                <i style="width:24%"></i>
+                            </div>
+                        </div>
+
+                        <div>
+                            Cash on delivery
+                            <b style="float:right">14%</b>
+                            <div class="meter">
+                                <i style="width:14%"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass" style="overflow:auto">
+                        <h3>Top products</h3>
+
+                        <table>
+                            <tr>
+                                <th>Product</th>
+                                <th class="r">Units</th>
+                                <th class="r">Revenue</th>
+                            </tr>
+
+                            <tr>
+                                <td>Crimson Strike FG Boots</td>
+                                <td class="r">230</td>
+                                <td class="r">$38,870</td>
+                            </tr>
+
+                            <tr>
+                                <td>Pink Phantom Elite Boots</td>
+                                <td class="r">110</td>
+                                <td class="r">$20,790</td>
+                            </tr>
+
+                            <tr>
+                                <td>Maroon Heritage Jersey</td>
+                                <td class="r">260</td>
+                                <td class="r">$17,940</td>
+                            </tr>
+
+                            <tr>
+                                <td>Champions Match Ball</td>
+                                <td class="r">300</td>
+                                <td class="r">$14,700</td>
+                            </tr>
+
+                            <tr>
+                                <td>Noir Modest Training Set</td>
+                                <td class="r">150</td>
+                                <td class="r">$12,750</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <div class="glass" style="overflow:auto">
+                <h3>Inventory</h3>
+
+                <table>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                    </tr>
+
+                    <tr>
+                        <td>Crimson Strike FG Boots</td>
+                        <td>shoes</td>
+                        <td>$169.00</td>
+                        <td>40</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pink Phantom Elite Boots</td>
+                        <td>shoes</td>
+                        <td>$189.00</td>
+                        <td>25</td>
+                    </tr>
+
+                    <tr>
+                        <td>Volt Laceless Boots</td>
+                        <td>shoes</td>
+                        <td>$159.00</td>
+                        <td>18</td>
+                    </tr>
+
+                    <tr>
+                        <td>Aqua Speed FG Boots</td>
+                        <td>shoes</td>
+                        <td>$149.00</td>
+                        <td>12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Neon Mint Pro Boots</td>
+                        <td>shoes</td>
+                        <td>$179.00</td>
+                        <td>30</td>
+                    </tr>
+
+                    <tr>
+                        <td>Maroon Heritage Jersey</td>
+                        <td>apparel</td>
+                        <td>$69.00</td>
+                        <td>80</td>
+                    </tr>
+
+                    <tr>
+                        <td>Emerald Heritage Polo</td>
+                        <td>apparel</td>
+                        <td>$65.00</td>
+                        <td>60</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ivory Away Jersey</td>
+                        <td>apparel</td>
+                        <td>$69.00</td>
+                        <td>70</td>
+                    </tr>
+
+                    <tr>
+                        <td>Forest Tricot Shorts</td>
+                        <td>apparel</td>
+                        <td>$45.00</td>
+                        <td>35</td>
+                    </tr>
+
+                    <tr>
+                        <td>Noir Modest Training Set</td>
+                        <td>apparel</td>
+                        <td>$85.00</td>
+                        <td>45</td>
+                    </tr>
+
+                    <tr>
+                        <td>Midnight Modest Set</td>
+                        <td>apparel</td>
+                        <td>$79.00</td>
+                        <td>38</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cloud Grey Training Set</td>
+                        <td>apparel</td>
+                        <td>$79.00</td>
+                        <td>50</td>
+                    </tr>
+
+                    <tr>
+                        <td>Champions Match Ball</td>
+                        <td>equipment</td>
+                        <td>$49.00</td>
+                        <td>100</td>
+                    </tr>
+
+                    <tr>
+                        <td>Zone Duffel Bag</td>
+                        <td>equipment</td>
+                        <td>$65.00</td>
+                        <td>45</td>
+                    </tr>
+                </table>
+            </div>
+
+            <br>
+
+            <div class="glass" style="overflow:auto">
+                <h3>Recent orders</h3>
+
+                <table>
+                    <tr>
+                        <th>ID</th>
+                        <th>Customer</th>
+                        <th>Payment</th>
+                        <th>Total</th>
+                    </tr>
+
+                    <tr>
+                        <td>#1001</td>
+                        <td>Sample Customer</td>
+                        <td>Card</td>
+                        <td>$456.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>#1002</td>
+                        <td>Sample Customer</td>
+                        <td>PayPal</td>
+                        <td>$89.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>#1003</td>
+                        <td>Sample Customer</td>
+                        <td>Cash</td>
+                        <td>$99.00</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p>
+                <small>Static demo data.</small>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <h3>THE TEAM BEHIND SPORTS ZONE</h3>
+
+            <div class="team">
+                <div class="glass">Armia Medhat</div>
+                <div class="glass">Ali Khaled</div>
+                <div class="glass">Fairouz Mohamed El Zouk</div>
+                <div class="glass">Farah Amr</div>
+                <div class="glass">Farah Essam</div>
+            </div>
+
+            <p>
+                Contact:
+                <a href="mailto:BNU@GMAIL.COM" style="color:var(--g)">BNU@GMAIL.COM</a>
+            </p>
+
+            <br>
+
+            <small>© 2026 SPORTS ZONE. ALL RIGHTS RESERVED.</small>
+        </div>
+    </footer>
+
+</body>
+</html>
